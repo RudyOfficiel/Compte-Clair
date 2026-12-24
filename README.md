@@ -10,10 +10,10 @@ Compte Clair est une application de finances personnelles **locale et hors ligne
 
 ## Fonctionnalités
 
-- **Vue d’ensemble** : solde du compte, revenus et dépenses du mois, graphiques d’évolution, répartition des dépenses et prochaines échéances.
+- **Vue d’ensemble** : solde du compte, revenus et dépenses du mois, courbe d’évolution du solde, flux des six derniers mois, suivi du budget du mois et prochaines échéances.
 - **Transactions** : ajout, modification et suppression, recherche, filtres, catégories, regroupement par date et total du jour. Les dépenses apparaissent en rouge, les revenus en vert.
-- **Projets d’épargne** : objectifs avec montant cible, dépôts et retraits, progression, date d’atteinte et animation de célébration. Les mouvements d’épargne sont isolés des statistiques de revenus et de dépenses.
-- **Budgets** : enveloppes mensuelles par catégorie de dépense, avec consommation, dépassement et reports.
+- **Projets d’épargne** : objectifs avec montant cible, dépôts et retraits, progression, date d’échéance facultative, suggestion de versement mensuel et animation de célébration. Les mouvements d’épargne sont isolés des statistiques de revenus et de dépenses.
+- **Budgets** : enveloppes mensuelles par catégorie de dépense, avec consommation, reste disponible et dépassement.
 - **Charges récurrentes** : charges hebdomadaires, mensuelles ou annuelles, prochaine date d’échéance, bouton « payer » et gestion des jours de fin de mois.
 - **Réglages** : profil, 9 devises d’affichage (euro par défaut), thème clair, sombre ou système, volume des sons, code PIN, sauvegarde et restauration.
 - **Code PIN** : code à 4 chiffres, stocké sous forme de hachage dans les données locales. Verrouillage manuel, automatique quand l’application passe en arrière-plan et après 3 minutes d’inactivité. En cas de code oublié, les données locales sont effacées.
@@ -65,7 +65,7 @@ La commande compile l’interface, empaquette Electron pour Windows x64 et produ
 
 - `dist-win/Compte-Clair/` : l’application non compressée ;
 - `release/Compte-Clair-<version>-Windows-portable.zip` : l’archive portable ;
-- `release/Compte-Clair-<version>-Windows-Setup.exe` : l’installateur NSIS, si `makensis` est disponible (variable `MAKENSIS` ou commande `makensis` dans le `PATH`).
+- `release/Compte-Clair-<version>-Windows-Setup.exe` : l’installateur NSIS, si `makensis` est disponible (variable `MAKENSIS`, commande `makensis` dans le `PATH`, ou emplacement Linux `/tmp/nsis/usr/bin/makensis`).
 
 ### Android
 
