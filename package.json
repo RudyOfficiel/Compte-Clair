@@ -1,0 +1,46 @@
+{
+  "name": "compte-clair",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Compte Clair — suivi de compte, budgets, charges et projets d'épargne.",
+  "author": "Compte Clair",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "typecheck": "tsc --noEmit",
+    "icons": "node scripts/generate-icons.mjs",
+    "electron:pack": "node scripts/package-windows.mjs",
+    "android:assets": "node scripts/generate-android-assets.mjs",
+    "android:sync": "npm run build && cap sync android",
+    "android:apk": "npm run android:sync && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/share": "^9.0.3",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "lucide-react": "^1.96.0",
+    "motion": "^15.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "@electron/packager": "^20.3.1",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "electron": "^45.8.2",
+    "png-to-ico": "^3.0.2",
+    "sharp": "^0.35.6",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.6"
+  }
+}
